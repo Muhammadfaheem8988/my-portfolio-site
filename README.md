@@ -1,16 +1,14 @@
 # Muhammad Faheem — Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. It can be deployed to Vercel as a static site without a build step.
+A responsive, single-page AI and machine learning portfolio built with plain HTML, CSS, and JavaScript. It can be deployed to Vercel as a static site without a build step.
 
 ## Run locally
 
 Open `index.html` in a browser, or serve the project directory with any static file server.
 
-## Personalize before publishing
+## Update portfolio content
 
-- Replace `hello@example.com` in `index.html` with your preferred contact email.
-- Add links to your social profiles and featured projects when ready.
-- Update the title and description in the document head if your role or focus changes.
+Edit `index.html` to update biography, achievements, experience, projects, skills, and contact details. The contact button currently links to the email address provided for the portfolio.
 
 ## Deploy to Vercel
 
