@@ -141,6 +141,18 @@
   font: 13px/1.7 var(--sans);
 }
 
+.award-verification {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--cyan);
+  font: 600 12px/1.5 var(--sans);
+}
+
+.award-verification:hover,
+.award-verification:focus-visible {
+  text-decoration: underline;
+}
+
 @media (max-width: 900px) {
   .award-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
