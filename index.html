@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Open+Sans:wght@400;500;600;700&family=Roboto+Slab:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="achievement-cards.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -61,13 +62,37 @@
 
       <section class="content-section section-wrap" id="achievements" aria-labelledby="achievements-title">
         <div class="section-heading"><p class="section-label"><span>02</span> ACHIEVEMENTS &amp; RECOGNITION</p><h2 id="achievements-title">A few milestones <span class="accent">along the way.</span></h2></div>
-        <div class="achievement-grid">
-          <article class="achievement-card featured-achievement"><span class="card-kicker">KAGGLE &amp; DEVPOST · 2026</span><h3>1st Place — OBSCURA: AI for Remote Sensing</h3><p>Placed first on the leaderboard and in final judging among 200+ participants from 40+ countries. Score: 0.87009, after approximately 86 experiments and site-level spatial validation.</p><span class="card-tag">REMOTE SENSING · MACHINE LEARNING</span></article>
-          <article class="achievement-card"><span class="card-kicker">AI WRAPPER CHALLENGE · 2025–2026</span><h3>National Finalist &amp; Regional Agriculture Winner</h3><p>Recognized for KisanAI among 1,500–2,000+ competing teams.</p></article>
-          <article class="achievement-card"><span class="card-kicker">ACADEMIC HONORS</span><h3>Valedictorian / Expected Batch Gold Medalist</h3><p>Rank 1 in the Department of Computer Science &amp; IT with a 4.00/4.00 CGPA. Prime Minister’s Youth Laptop Scheme Merit Award (2025).</p></article>
-          <article class="achievement-card"><span class="card-kicker">COMPETITIVE PROGRAMMING · 2026</span><h3>CALICO Fall ’26</h3><p>Ranked #1 in Pakistan (Silver Brick) and #169/486 globally (Bronze Brick).</p></article>
-          <article class="achievement-card"><span class="card-kicker">PUZZLE COMPETITION · 2026</span><h3>Harvard CS50x Puzzle Day</h3><p>Winner with a perfect score, solving all 9 of 9 puzzles.</p></article>
-          <article class="achievement-card"><span class="card-kicker">TEACHING &amp; MENTORSHIP</span><h3>Topmate Top 1% Global Mentor</h3><p>Recognized among the top 1% of mentors on Topmate.</p></article>
+        <svg class="award-symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <symbol id="award-medal" viewBox="0 0 24 24"><circle cx="12" cy="15" r="5"/><path d="m8 11-4-8h5l3 6 3-6h5l-4 8"/></symbol>
+          <symbol id="award-trophy" viewBox="0 0 24 24"><path d="M8 3h8v6a4 4 0 0 1-8 0V3ZM8 5H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4m-4 2v5m-5 3h10m-8-3h6"/></symbol>
+          <symbol id="award-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v13"/></symbol>
+          <symbol id="award-mentor" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
+        </svg>
+        <div class="award-grid">
+          <article class="award-card">
+            <div class="award-cover cover-blue"><div class="cover-placeholder" aria-hidden="true"><svg><use href="#award-trophy"/></svg><span>OBSCURA · 2026</span><small>Certificate image pending</small></div></div>
+            <div class="award-body"><h3><svg aria-hidden="true"><use href="#award-trophy"/></svg><span>OBSCURA: AI for Remote Sensing</span></h3><span class="award-badge">1st Place</span><p>First on the Kaggle leaderboard and in final judging among 200+ participants from 40+ countries. Score: 0.87009 after approximately 86 experiments and site-level spatial validation.</p></div>
+          </article>
+          <article class="award-card">
+            <div class="award-cover cover-teal"><div class="cover-placeholder" aria-hidden="true"><svg><use href="#award-medal"/></svg><span>AI WRAPPER · 2025–26</span><small>Certificate image pending</small></div></div>
+            <div class="award-body"><h3><svg aria-hidden="true"><use href="#award-medal"/></svg><span>National AI Wrapper Challenge</span></h3><span class="award-badge">National Finalist · Regional Winner</span><p>KisanAI was recognized in the agriculture sector among 1,500–2,000+ competing teams.</p></div>
+          </article>
+          <article class="award-card">
+            <div class="award-cover cover-violet"><div class="cover-placeholder" aria-hidden="true"><svg><use href="#award-book"/></svg><span>ACADEMIC HONORS</span><small>Certificate image pending</small></div></div>
+            <div class="award-body"><h3><svg aria-hidden="true"><use href="#award-book"/></svg><span>Valedictorian / Expected Batch Gold Medalist</span></h3><span class="award-badge">Rank 1 · 4.00 CGPA</span><p>Rank 1 in the Department of Computer Science &amp; IT. Prime Minister’s Youth Laptop Scheme Merit Award (2025).</p></div>
+          </article>
+          <article class="award-card">
+            <div class="award-cover has-certificate"><img src="assets/calico-fall-2026.png" alt="CALICO Fall 2026 certificate for team Legendary Coders" loading="lazy" /></div>
+            <div class="award-body"><h3><svg aria-hidden="true"><use href="#award-medal"/></svg><span>CALICO Fall ’26</span></h3><span class="award-badge">Silver Brick · Bronze Brick</span><p>With team Legendary Coders, ranked #17/107 in Pakistan (Silver Brick) and #169/486 globally (Bronze Brick).</p></div>
+          </article>
+          <article class="award-card">
+            <div class="award-cover has-certificate"><img src="assets/cs50x-puzzle-day-2026.png" alt="CS50x Puzzle Day 2026 participation certificate for Muhammad Faheem" loading="lazy" /></div>
+            <div class="award-body"><h3><svg aria-hidden="true"><use href="#award-book"/></svg><span>Harvard CS50x Puzzle Day</span></h3><span class="award-badge">Perfect Score · 9/9</span><p>Earned the 2026 certificate by solving all nine puzzles in the collaborative computer science challenge.</p></div>
+          </article>
+          <article class="award-card">
+            <div class="award-cover cover-rose"><div class="cover-placeholder" aria-hidden="true"><svg><use href="#award-mentor"/></svg><span>TOPMATE</span><small>Recognition image pending</small></div></div>
+            <div class="award-body"><h3><svg aria-hidden="true"><use href="#award-mentor"/></svg><span>Topmate Global Mentor</span></h3><span class="award-badge">Top 1%</span><p>Recognized among the top 1% of mentors on Topmate.</p></div>
+          </article>
         </div>
       </section>
 

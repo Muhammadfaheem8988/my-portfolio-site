@@ -1,0 +1,151 @@
+/* Achievement cards: replace a cover placeholder with an image as certificates arrive. */
+.award-symbols {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.award-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.award-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #16354a;
+  border-radius: 14px;
+  background: #061121;
+  transition: border-color .2s ease, transform .2s ease;
+}
+
+.award-card:hover {
+  border-color: #23748a;
+  transform: translateY(-3px);
+}
+
+.award-cover {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #0b2337;
+}
+
+.award-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.award-cover.has-certificate {
+  background: #f7f7f7;
+}
+
+.award-cover.has-certificate img {
+  object-fit: contain;
+}
+
+.cover-placeholder {
+  --cover-color: #2fc7eb;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: var(--cover-color);
+  background:
+    radial-gradient(ellipse at 50% 45%, color-mix(in srgb, var(--cover-color) 22%, transparent), transparent 60%),
+    linear-gradient(135deg, #0b2639, #071321 75%);
+}
+
+.cover-placeholder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .3;
+  background-image: linear-gradient(#ffffff17 1px, transparent 1px), linear-gradient(90deg, #ffffff17 1px, transparent 1px);
+  background-size: 30px 30px;
+  mask-image: radial-gradient(ellipse, transparent 15%, #000 75%);
+}
+
+.cover-placeholder svg,
+.award-body h3 svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cover-placeholder svg {
+  width: 37px;
+  height: 37px;
+  filter: drop-shadow(0 0 10px color-mix(in srgb, var(--cover-color) 45%, transparent));
+}
+
+.cover-placeholder span {
+  font: 600 12px var(--mono);
+  letter-spacing: 1px;
+}
+
+.cover-placeholder small {
+  color: #a5b5c7;
+  font: 10px var(--sans);
+}
+
+.cover-teal .cover-placeholder { --cover-color: #52d8bf; }
+.cover-violet .cover-placeholder { --cover-color: #b4a0ff; }
+.cover-amber .cover-placeholder { --cover-color: #f3bb62; }
+.cover-indigo .cover-placeholder { --cover-color: #8ea9ff; }
+.cover-rose .cover-placeholder { --cover-color: #f591b5; }
+
+.award-body {
+  padding: 20px;
+}
+
+.award-body h3 {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 10px;
+  color: var(--text);
+  font: 600 clamp(17px, 1.6vw, 22px)/1.3 var(--serif);
+}
+
+.award-body h3 svg {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  margin-top: 3px;
+  color: var(--cyan);
+}
+
+.award-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 1px solid #175064;
+  border-radius: 999px;
+  color: #b9d8e4;
+  font: 600 11px/1.4 var(--sans);
+}
+
+.award-body p {
+  margin: 12px 0 0;
+  color: #a5b4c7;
+  font: 13px/1.7 var(--sans);
+}
+
+@media (max-width: 900px) {
+  .award-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px) {
+  .award-grid { grid-template-columns: 1fr; gap: 14px; }
+  .award-body { padding: 17px; }
+}
